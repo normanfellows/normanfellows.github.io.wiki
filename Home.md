@@ -1,1 +1,18 @@
-<img width="100%" height="auto" alt="train_arriving" src="https://github.com/user-attachments/assets/35d8f76a-ac80-475e-8f7a-d50472438b90" />
+ARCHIBLOG ARCHIVE
+
+This repository preserves research, projects,
+documents and archival materials relating to
+the development of progressing architecture.
+
+The archive supports a catalogue-thesis exploring
+architecture as part of the commons, adaptive
+systems, and anticipatory design.
+
+Explore:
+
+• Projects
+• Concepts
+• Chronology
+• Bibliography
+• Norman Fellows Fonds
+• Catalogue Thesis
