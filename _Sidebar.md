@@ -1,1 +1,0 @@
-[[Miraheze](url)](https://architecture.miraheze.org/wiki/Main_Page)
