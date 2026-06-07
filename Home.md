@@ -5,6 +5,8 @@ research materials, documents and
 commentary relating to progressing
 architecture.
 
+
+
 normanfellows.github.io
 │
 ├── Website
