@@ -4,4 +4,4 @@
 
 [Atom](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/atom.md)
 
-[Dukeries Thinkbelt](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/dukeries thinkbelt.md)
+[Dukeries Thinkbelt](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/dukeries_thinkbelt.md)
