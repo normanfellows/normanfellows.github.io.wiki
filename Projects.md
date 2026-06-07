@@ -1,1 +1,1 @@
-* Domestikit 
+[Edukit](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/edukit.md)
