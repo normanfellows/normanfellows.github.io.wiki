@@ -1,11 +1,6 @@
-NORMAN FELLOWS WIKI
+Welcome
 
-This wiki contains:
-
-• Bibliography
-• Chronology
-• Concepts
-• Projects
-• Catalogue Thesis
-
-and all the detailed pages - see dropdown menu (right).
+This wiki provides access to projects,
+research materials, documents and
+commentary relating to progressing
+architecture.
