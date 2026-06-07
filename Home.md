@@ -1,10 +1,6 @@
 NORMAN FELLOWS WIKI
 
-The structured knowledge base.
-
-The visitor arrives from the website.
-
-The wiki contains:
+This wiki contains:
 
 • Bibliography
 • Chronology
@@ -12,4 +8,4 @@ The wiki contains:
 • Projects
 • Catalogue Thesis
 
-and all the detailed pages.
+and all the detailed pages - see dropdown menu (right).
