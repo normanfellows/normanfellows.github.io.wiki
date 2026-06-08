@@ -6,10 +6,10 @@
 
 [Edukit](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/edukit.md)
 
-[Eurothink](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/edukit.md)
+[Eurothink](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/eurothink.md)
 
-[Extraterrestrial](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/edukit.md)
+[Extraterrestrial](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/extraterrestrial.md)
 
-[IFPRI 2](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/edukit.md)
+[IFPRI 2](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/ifpri_2.md)
 
-[Oxbridge Community College](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/edukit.md)
+[Oxbridge Community College](https://github.com/normanfellows/normanfellows.github.io/blob/main/projects/oxbridge_community_college.md)
