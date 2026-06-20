@@ -8,9 +8,7 @@
 
 This wiki provides access to projects, research materials, documents and commentary relating to progressing architecture.
 
-## Norman Fellows Website
-
-[Visit Website](https://normanfellows.github.io)
+[Visit Norman Fellows Website](https://normanfellows.github.io)
 
 
 
